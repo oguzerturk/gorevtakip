@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Görev Takip Uygulaması</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <header class="text-center mb-4">
+                    <h1 class="fw-bold">Görev Takip Uygulaması</h1>
+                    <p class="text-muted">Günlük görevlerini kolayca yönet.</p>
+                </header>
+                <section class="card shadow-sm border-0">
+                    <div class="card-body p-4">
+                        <form id="taskForm" class="d-flex gap-2 mb-4">
+                            <input type="text" id="taskInput" class="form-control" placeholder="Yeni görev yaz..." required>
+                            <button type="submit" class="btn btn-primary">Ekle</button>
+                        </form>
+                        <div class="d-flex justify-content-between mb-3">
+                            <h5 class="mb-0">Görevlerim</h5>
+                            <span class="badge bg-primary" id="taskCount">0 görev</span>
+                        </div>
+                        <ul id="taskList" class="list-group"></ul>
+                        <p id="emptyMessage" class="text-center text-muted mt-4">Henüz görev eklemedin.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

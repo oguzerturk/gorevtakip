@@ -1,0 +1,29 @@
+body {
+    background-color: #f3f5f9;
+    min-height: 100vh;
+}
+.card {
+    border-radius: 16px;
+}
+#taskInput {
+    padding: 12px;
+}
+.list-group-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px;
+}
+.task-text {
+    overflow-wrap: anywhere;
+}
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+.task-actions {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
